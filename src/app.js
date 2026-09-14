@@ -25,6 +25,7 @@ class ExpressionTrainer {
     this.btnResume = document.getElementById('btn-resume');
     this.btnStop = document.getElementById('btn-stop');
     this.btnReport = document.getElementById('btn-report');
+    this.btnHome = document.getElementById('btn-home');
     this.btnSettings = document.getElementById('btn-settings');
     this.btnCloseReport = document.getElementById('btn-close-report');
     this.btnClosePaste = document.getElementById('btn-close-paste');
@@ -54,6 +55,7 @@ class ExpressionTrainer {
     this.btnResume.addEventListener('click', () => this.resumeRecording());
     this.btnStop.addEventListener('click', () => this.stopRecording());
     this.btnReport.addEventListener('click', () => this.generateReport());
+    this.btnHome.addEventListener('click', () => this.returnHome());
     this.btnSettings.addEventListener('click', () => window.api.openSettings());
     document.getElementById('btn-prompt-editor').addEventListener('click', () => window.api.openPromptEditor());
     this.btnCloseReport.addEventListener('click', () => this.reportModal.classList.add('hidden'));
@@ -368,6 +370,13 @@ class ExpressionTrainer {
   }
 
   // ===== 工具 =====
+
+  async returnHome() {
+    const hasSession = this.isRecording || this.fullText.trim();
+    if (hasSession && !confirm('返回后，本次未保存的内容将丢失。确定返回吗？')) return;
+    if (this.isRecording) await this.stopRecording();
+    window.location.href = 'home.html';
+  }
 
   updateTimer() {
     let totalPaused = this.pausedTime;
