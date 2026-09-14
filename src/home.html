@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>宇宙无敌表达训练</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      color-scheme: dark;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #050505;
+      color: #fff;
+      overflow: hidden;
+      -webkit-app-region: drag;
+    }
+
+    .home {
+      min-height: 100vh;
+      display: grid;
+      grid-template-rows: auto 1fr;
+      padding: 38px clamp(24px, 6vw, 88px) 48px;
+    }
+
+    .brand {
+      color: #777;
+      font-size: 13px;
+    }
+
+    .mode-section {
+      width: min(920px, 100%);
+      align-self: center;
+      justify-self: center;
+    }
+
+    h1 {
+      margin-bottom: 28px;
+      font-size: 28px;
+      font-weight: 600;
+    }
+
+    .mode-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .mode-link {
+      min-height: 210px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 26px;
+      border: 1px solid #292929;
+      border-radius: 8px;
+      background: #111;
+      color: #fff;
+      text-decoration: none;
+      transition: border-color 160ms ease, background 160ms ease, transform 160ms ease;
+      -webkit-app-region: no-drag;
+    }
+
+    .mode-link:hover,
+    .mode-link:focus-visible {
+      border-color: #E5007E;
+      background: #171717;
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    .mode-index {
+      color: #666;
+      font-family: "SF Mono", Consolas, monospace;
+      font-size: 13px;
+    }
+
+    .mode-name {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 30px;
+      font-weight: 600;
+    }
+
+    .mode-arrow {
+      color: #E5007E;
+      font-size: 26px;
+    }
+
+    @media (max-width: 680px) {
+      body { overflow-y: auto; }
+      .home { padding: 32px 20px; }
+      .mode-section { align-self: start; margin-top: 18vh; }
+      .mode-grid { grid-template-columns: 1fr; }
+      .mode-link { min-height: 150px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="home">
+    <div class="brand">宇宙无敌表达训练</div>
+    <section class="mode-section" aria-labelledby="mode-title">
+      <h1 id="mode-title">选择模式</h1>
+      <div class="mode-grid">
+        <a class="mode-link" href="practice.html">
+          <span class="mode-index">01</span>
+          <span class="mode-name">练习 <span class="mode-arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="mode-link" href="index.html">
+          <span class="mode-index">02</span>
+          <span class="mode-name">演讲 <span class="mode-arrow" aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>练习 - 宇宙无敌表达训练</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      color-scheme: dark;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #050505;
+      color: #fff;
+      -webkit-app-region: drag;
+    }
+
+    .practice-header {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 24px 36px;
+      border-bottom: 1px solid #1d1d1d;
+    }
+
+    .back-link {
+      width: 32px;
+      height: 32px;
+      display: grid;
+      place-items: center;
+      border-radius: 6px;
+      color: #888;
+      font-size: 24px;
+      line-height: 1;
+      text-decoration: none;
+      -webkit-app-region: no-drag;
+    }
+
+    .back-link:hover,
+    .back-link:focus-visible {
+      background: #1a1a1a;
+      color: #fff;
+      outline: none;
+    }
+
+    .page-name {
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .practice-main {
+      min-height: calc(100vh - 76px);
+      display: grid;
+      place-items: center;
+      padding: 32px;
+    }
+
+    .practice-state {
+      width: min(640px, 100%);
+      padding: 32px 0;
+      border-top: 1px solid #333;
+      border-bottom: 1px solid #333;
+    }
+
+    .status {
+      color: #E5007E;
+      font-family: "SF Mono", Consolas, monospace;
+      font-size: 12px;
+    }
+
+    h1 {
+      margin-top: 18px;
+      font-size: clamp(28px, 5vw, 46px);
+      font-weight: 600;
+      line-height: 1.25;
+    }
+
+    p {
+      margin-top: 14px;
+      color: #777;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header class="practice-header">
+    <a class="back-link" href="home.html" title="返回模式选择" aria-label="返回模式选择">←</a>
+    <span class="page-name">练习</span>
+  </header>
+  <main class="practice-main">
+    <section class="practice-state">
+      <span class="status">EXPLORING</span>
+      <h1>从一个真实问题开始</h1>
+      <p>练习流程将在这里逐步展开。</p>
+    </section>
+  </main>
+</body>
+</html>

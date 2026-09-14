@@ -155,11 +155,13 @@ button, input, select, .subtitle-scroll, .feedback-content, .modal-body {
   flex-shrink: 0;
 }
 .app-title { font-size: 13px; color: #555; letter-spacing: 1px; }
-.topbar-right { display: flex; align-items: center; gap: 12px; }
+.topbar-left, .topbar-right { display: flex; align-items: center; gap: 12px; }
 .timer { font-size: 16px; font-family: "SF Mono", monospace; color: #555; }
 .timer.active { color: #E5007E; animation: pulse 1.5s ease-in-out infinite; }
 @keyframes pulse { 0%,100%{opacity:1;} 50%{opacity:0.5;} }
-.btn-icon { background:none; border:none; font-size:18px; cursor:pointer; padding:4px; }
+.btn-icon { background:none; border:none; color:#888; font-size:18px; cursor:pointer; padding:4px; }
+.btn-icon:hover { color:#fff; }
+.btn-home { width:28px; height:28px; font-size:22px; line-height:1; }
 
 /* 字幕滚动区——关键！ */
 .subtitle-scroll {
